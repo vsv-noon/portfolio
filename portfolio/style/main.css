@@ -17,21 +17,140 @@ header {
   max-width: 90rem;
   display: flex;
   justify-content: space-between;
-  background: #222222;
+  background: #222;
   padding: 1.125rem 1.25rem;
 }
 header .header-navlist {
   display: flex;
-  gap: 20px;
+  gap: 1.25rem;
 }
 header .header-navlist a {
   color: #fff;
   text-align: center;
-  /* component/base */
   font-family: Oswald;
-  font-size: 16px;
+  font-size: 1rem;
   font-style: normal;
   font-weight: 400;
   line-height: 24px; /* 150% */
   text-transform: uppercase;
+}
+
+#hero {
+  margin: 0 auto;
+  max-width: 90rem;
+  padding-right: 1.25rem;
+  background: #222;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#hero .copyright {
+  position: relative;
+  height: 56.25rem;
+  width: 3.75rem;
+}
+#hero .copyright .copyright-text {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  transform-origin: 0 0;
+  transform: rotate(270deg);
+  display: inline-block;
+  white-space: nowrap;
+  color: #fff;
+  /* body/small */
+  font-family: Mulish;
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 60px; /* 133.333% */
+}
+#hero .copyright .copyright-text span {
+  display: inline-block;
+  width: 33.5rem;
+  border: 1px solid #fff;
+  margin: 0 0.625rem;
+}
+#hero .hero-info {
+  max-width: 46.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 2.5rem;
+  padding-top: 10rem;
+}
+#hero .hero-info .hero-advert-block {
+  display: flex;
+  gap: 3.75rem;
+}
+#hero .hero-info .hero-advert-block .hero-advert {
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  text-align: right;
+  /* body/base */
+  font-family: Mulish;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 150% */
+}
+#hero .hero-info .hero-advert-block .hero-advert span {
+  color: #fff;
+  text-align: right;
+  /* body/decoration */
+  font-family: Oswald;
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 54px; /* 112.5% */
+  text-transform: uppercase;
+}
+#hero .btn-scroll-down {
+  background: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  color: #fff;
+  /* body/base */
+  font-family: Mulish;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 150% */
+}
+#hero .h1 {
+  color: #fff;
+  font-family: Oswald;
+  font-size: 7.25rem;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 132px; /* 113.793% */
+  text-transform: uppercase;
+}
+#hero .h3 {
+  color: #fff;
+  /* heading/h3 */
+  font-family: Oswald;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28px; /* 140% */
+  text-transform: uppercase;
+  padding-bottom: 10rem;
+}
+#hero .hero-greeting img {
+  width: 17.5rem;
+  padding-bottom: 18.5rem;
+}
+#hero p {
+  max-width: 13.75rem;
+  color: #fff;
+  text-align: right;
+  /* body/base */
+  font-family: Mulish;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 150% */
 }/*# sourceMappingURL=main.css.map */
