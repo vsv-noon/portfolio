@@ -2,7 +2,8 @@
   margin: 0 auto;
   max-width: rem(1440);
   padding-right: rem(20);
-  background: #222;
+  background: var(--bg-dark);
+  color: var(--font-light);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -12,9 +13,7 @@
     height: rem(900);
     width: rem(60);
 
-
     .copyright-text {
-
       position: absolute;
       bottom: 0;
       left: 0;
@@ -24,8 +23,6 @@
       transform: rotate(270deg);
       display: inline-block;
       white-space: nowrap;
-
-      color: #fff;
 
       /* body/small */
       font-family: Mulish;
@@ -60,7 +57,6 @@
         display: flex;
         flex-direction: column;
         span {
-          color: #fff;
           text-align: right;
 
           /* body/decoration */
@@ -71,7 +67,6 @@
           line-height: 54px; /* 112.5% */
           text-transform: uppercase;
         }
-        color: #fff;
         text-align: right;
 
         /* body/base */
@@ -85,27 +80,35 @@
   }
 
   .btn-scroll-down {
+    display: flex;
+    gap: rem(8);
     background: transparent;
     border: none;
     outline: none;
     cursor: pointer;
-    color: #fff;
-
-
-    /* body/base */
+    color: var(--font-light);
     font-family: Mulish;
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
-    line-height: 24px; /* 150% */
-  }
 
-  .h1 {
-    color: #fff;
+    transition: all 0.3s ease-in-out;
+
+    svg {
+      stroke: var(--font-light);
+    }
+
+    @include hover {
+      color: var(--font-red);
+    }
+
+    @include hover-svg {
+      transition: all 0.3s ease-in-out;
+      stroke: var(--font-red);
+    }
   }
 
   .h3 {
-    color: #fff;
     padding-bottom: rem(160);
   }
 
@@ -118,7 +121,6 @@
 
   p {
     max-width: rem(220);
-    color: #fff;
     text-align: right;
   }
 }

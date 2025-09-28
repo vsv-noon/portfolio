@@ -1,5 +1,7 @@
 /* Base */
 @import "./base/base";
+@import "./base/media";
+@import "./base/variables";
 @import "./base/typography";
 
 /* Blocks */
@@ -9,3 +11,4 @@
 @import "./blocks/portfolio";
 @import "./blocks/price";
 @import "./blocks/faq";
+@import "./blocks/footer";

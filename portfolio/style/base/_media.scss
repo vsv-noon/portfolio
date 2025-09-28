@@ -1,0 +1,15 @@
+@mixin hover {
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      @content;
+    }
+  }
+}
+
+@mixin hover-svg {
+  @media (hover: hover) and (pointer: fine) {
+    &:hover svg {
+      @content;
+    }
+  }
+}
