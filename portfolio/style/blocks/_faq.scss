@@ -1,0 +1,36 @@
+#faq {
+  margin: 0 auto;
+  max-width: rem(1440);
+  display: flex;
+  justify-content: space-between;
+  padding: rem(60) rem(20);
+  background: #222;
+  color: #fff;
+}
+
+.faq-text {
+  width: 49%;
+  display: flex;
+  flex-direction: column;
+  gap: rem(12);
+}
+
+.faq-accordion {
+  width: 49%;
+
+  .h3 {
+    margin: rem(18) 0;
+  }
+}
+
+.faq-accordion-item {
+  border-bottom: rem(1) solid #fff;
+}
+
+.p-accordion {
+  margin-bottom: rem(20);
+}
+
+.hidden {
+  display: none;
+}
