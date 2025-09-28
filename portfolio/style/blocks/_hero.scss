@@ -8,6 +8,16 @@
   justify-content: space-between;
   align-items: center;
 
+  @include tablet-above {
+    #img-10 {
+      display: none;
+    }
+  }
+
+  @include tablet {
+    // max-width: rem(768);
+  }
+
   .copyright {
     position: relative;
     height: rem(900);
@@ -95,16 +105,16 @@
     transition: all 0.3s ease-in-out;
 
     svg {
+      transition: all 0.3s ease-in-out;
       stroke: var(--font-light);
     }
 
     @include hover {
       color: var(--font-red);
-    }
 
-    @include hover-svg {
-      transition: all 0.3s ease-in-out;
-      stroke: var(--font-red);
+      svg {
+        stroke: var(--font-red);
+      }
     }
   }
 

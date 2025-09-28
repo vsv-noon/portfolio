@@ -10,6 +10,10 @@ html {
   scroll-behavior: smooth;
 }
 
+.lock {
+  overflow: hidden;
+}
+
 @function rem($pixel) {
   @return calc($pixel / 16) + rem;
 }

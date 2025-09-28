@@ -30,6 +30,10 @@ footer {
       @include hover {
         border: rem(1) solid var(--bg-red);
       }
+
+      @include tablet {
+        width: rem(256);
+      }
     }
 
     .input-name {

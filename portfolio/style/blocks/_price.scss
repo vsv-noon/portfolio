@@ -3,15 +3,22 @@
   max-width: rem(1440);
   padding: rem(60) rem(20);
   color: var(--font-dark);
-
+  
   .price-text {
     display: flex;
     flex-direction: column;
     gap: rem(12);
   }
-
+  
   .p-price {
     margin-bottom: rem(60);
+  }
+
+  .price-block {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: rem(40);
   }
 
   .price-card {
@@ -57,10 +64,6 @@
     }
   }
 
-  .price-block {
-    display: flex;
-    gap: rem(40);
-  }
 
   .price-card-bottom {
     display: flex;

@@ -6,37 +6,50 @@
   padding: rem(60) rem(20);
   background: #222;
   color: #fff;
-}
 
-.faq-text {
-  width: 49%;
-  display: flex;
-  flex-direction: column;
-  gap: rem(12);
-}
+  @include tablet {
+    max-width: rem(768);
+    flex-direction: column;
+  }
 
-.faq-accordion {
-  width: 49%;
+  .faq-text {
+    width: 49%;
+    display: flex;
+    flex-direction: column;
+    gap: rem(12);
 
-  .h3 {
-    margin: rem(18) 0;
-    cursor: pointer;
-    transition: all 0.3s ease-in-out;
-
-    @include hover {
-      color: var(--font-red);
+    @include tablet {
+      width: 100%;
     }
   }
-}
 
-.faq-accordion-item {
-  border-bottom: rem(1) solid #fff;
-}
+  .faq-accordion {
+    width: 49%;
 
-.p-accordion {
-  margin-bottom: rem(20);
-}
+    @include tablet {
+      width: 100%;
+    }
 
-.hidden {
-  display: none;
+    .h3 {
+      margin: rem(18) 0;
+      cursor: pointer;
+      transition: all 0.3s ease-in-out;
+
+      @include hover {
+        color: var(--font-red);
+      }
+    }
+
+    .faq-accordion-item {
+      border-bottom: rem(1) solid #fff;
+    }
+
+    .p-accordion {
+      margin-bottom: rem(20);
+    }
+
+    .hidden {
+      display: none;
+    }
+  }
 }

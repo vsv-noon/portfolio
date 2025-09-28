@@ -11,6 +11,10 @@ html {
   scroll-behavior: smooth;
 }
 
+.lock {
+  overflow: hidden;
+}
+
 :root {
   --bg-dark: rgba(34, 34, 34, 1);
   --font-dark: rgba(34, 34, 34, 1);
@@ -26,6 +30,18 @@ html {
   font-weight: 300;
   line-height: 8.25rem;
   text-transform: uppercase;
+}
+@media (max-width: 48rem) {
+  .h1 {
+    font-size: 4.25rem;
+    line-height: 5rem;
+  }
+}
+@media (max-width: 23.75rem) {
+  .h1 {
+    font-size: 3.5rem;
+    line-height: 4rem;
+  }
 }
 
 .h2 {
@@ -63,9 +79,32 @@ header {
   background: var(--bg-dark);
   padding: 1.125rem 1.25rem;
 }
+@media (max-width: 48rem) {
+  header {
+    max-width: 48rem;
+  }
+}
+header .header-logo {
+  z-index: 2;
+}
 header .header-navlist {
   display: flex;
   gap: 1.25rem;
+}
+@media (max-width: 48rem) {
+  header .header-navlist {
+    position: fixed;
+    top: 0;
+    right: -100vw;
+    width: 100vw;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: var(--bg-dark);
+    transition-duration: 0.3s;
+    z-index: 1;
+  }
 }
 header .header-navlist .nav-link {
   color: var(--font-light);
@@ -83,6 +122,53 @@ header .header-navlist .nav-link {
     color: var(--font-red);
   }
 }
+header .header-nav .navlist-open {
+  right: 0;
+}
+header .burger-button {
+  display: none;
+  position: relative;
+  width: 2.5rem;
+  height: 1.3125rem;
+  cursor: pointer;
+  align-items: center;
+  justify-content: end;
+  z-index: 2;
+}
+header .burger-button::before {
+  content: "";
+  width: 50%;
+  height: 0.125rem;
+  background: var(--font-light);
+  transform: translateY(0.25rem);
+  transition: all 0.3s ease-in-out;
+}
+header .burger-button::after {
+  position: absolute;
+  content: "";
+  width: 25%;
+  height: 0.125rem;
+  background: var(--font-light);
+  transform: translateY(-0.25rem);
+  transition: all 0.3s ease-in-out;
+}
+header .burger-button.menu-active::before {
+  transform: translateY(0) rotate(45deg);
+}
+header .burger-button.menu-active::after {
+  width: 50%;
+  transform: translateY(0) rotate(-45deg);
+}
+@media (hover: hover) and (pointer: fine) {
+  header .burger-button:hover:hover::before, header .burger-button:hover:hover::after {
+    background: var(--bg-red);
+  }
+}
+@media (max-width: 48rem) {
+  header .burger-button {
+    display: flex;
+  }
+}
 
 #hero {
   margin: 0 auto;
@@ -93,6 +179,11 @@ header .header-navlist .nav-link {
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+@media (max-width: 89.9375rem) {
+  #hero #img-10 {
+    display: none;
+  }
 }
 #hero .copyright {
   position: relative;
@@ -168,16 +259,14 @@ header .header-navlist .nav-link {
   transition: all 0.3s ease-in-out;
 }
 #hero .btn-scroll-down svg {
+  transition: all 0.3s ease-in-out;
   stroke: var(--font-light);
 }
 @media (hover: hover) and (pointer: fine) {
   #hero .btn-scroll-down:hover {
     color: var(--font-red);
   }
-}
-@media (hover: hover) and (pointer: fine) {
   #hero .btn-scroll-down:hover svg {
-    transition: all 0.3s ease-in-out;
     stroke: var(--font-red);
   }
 }
@@ -218,12 +307,26 @@ header .header-navlist .nav-link {
   flex-direction: column;
   gap: 0.75rem;
 }
+@media (max-width: 48rem) {
+  #about {
+    flex-direction: column;
+  }
+  #about .about-right img {
+    display: none;
+  }
+}
 
 #portfolio {
   margin: 0 auto;
   padding: 3.75rem 0;
   max-width: 90rem;
   background: #222;
+  overflow: hidden;
+}
+@media (max-width: 48rem) {
+  #portfolio {
+    max-width: 48rem;
+  }
 }
 #portfolio .h2 {
   color: #fff;
@@ -255,6 +358,12 @@ header .header-navlist .nav-link {
 }
 #price .p-price {
   margin-bottom: 3.75rem;
+}
+#price .price-block {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.5rem;
 }
 #price .price-card {
   border: 1px solid var(--bg-dark);
@@ -292,10 +401,6 @@ header .header-navlist .nav-link {
 }
 #price .ul-card li {
   list-style-type: square;
-}
-#price .price-block {
-  display: flex;
-  gap: 2.5rem;
 }
 #price .price-card-bottom {
   display: flex;
@@ -335,37 +440,48 @@ header .header-navlist .nav-link {
   background: #222;
   color: #fff;
 }
-
-.faq-text {
+@media (max-width: 48rem) {
+  #faq {
+    max-width: 48rem;
+    flex-direction: column;
+  }
+}
+#faq .faq-text {
   width: 49%;
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
 }
-
-.faq-accordion {
+@media (max-width: 48rem) {
+  #faq .faq-text {
+    width: 100%;
+  }
+}
+#faq .faq-accordion {
   width: 49%;
 }
-.faq-accordion .h3 {
+@media (max-width: 48rem) {
+  #faq .faq-accordion {
+    width: 100%;
+  }
+}
+#faq .faq-accordion .h3 {
   margin: 1.125rem 0;
   cursor: pointer;
   transition: all 0.3s ease-in-out;
 }
 @media (hover: hover) and (pointer: fine) {
-  .faq-accordion .h3:hover {
+  #faq .faq-accordion .h3:hover {
     color: var(--font-red);
   }
 }
-
-.faq-accordion-item {
+#faq .faq-accordion .faq-accordion-item {
   border-bottom: 0.0625rem solid #fff;
 }
-
-.p-accordion {
+#faq .faq-accordion .p-accordion {
   margin-bottom: 1.25rem;
 }
-
-.hidden {
+#faq .faq-accordion .hidden {
   display: none;
 }
 
@@ -399,6 +515,11 @@ footer .contact-form input[type=text] {
 @media (hover: hover) and (pointer: fine) {
   footer .contact-form input[type=text]:hover {
     border: 0.0625rem solid var(--bg-red);
+  }
+}
+@media (max-width: 48rem) {
+  footer .contact-form input[type=text] {
+    width: 16rem;
   }
 }
 footer .contact-form .input-name {
