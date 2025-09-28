@@ -1,0 +1,37 @@
+/* Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Blocks */
+header {
+  margin: 0 auto;
+  max-width: 90rem;
+  display: flex;
+  justify-content: space-between;
+  background: #222222;
+  padding: 1.125rem 1.25rem;
+}
+header .header-navlist {
+  display: flex;
+  gap: 20px;
+}
+header .header-navlist a {
+  color: #fff;
+  text-align: center;
+  /* component/base */
+  font-family: Oswald;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 150% */
+  text-transform: uppercase;
+}/*# sourceMappingURL=main.css.map */
