@@ -14,6 +14,10 @@
     max-width: rem(360);
     margin: rem(10) 0 rem(40) rem(20);
     color: #fff;
+
+    @include mobile-above {
+      max-width: rem(330);
+    }
   }
 
   .portfolio-images {
@@ -21,6 +25,12 @@
     align-items: center;
     gap: rem(20);
     padding-bottom: rem(122);
+
+    @include tablet-above {
+      justify-content: center;
+    }
+
+
 
     img {
       height: 100%;

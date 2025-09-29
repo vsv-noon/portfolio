@@ -16,6 +16,12 @@ footer {
     gap: rem(8);
     padding: rem(20);
 
+    @include mobile-above {
+      flex-direction: column;
+      align-items: center;
+      gap: rem(6);
+    }
+
     input[type="text"] {
       // width: rem(380);
       width: 27.2%;
@@ -40,6 +46,10 @@ footer {
 
       @include tablet {
         width: rem(256);
+      }
+
+      @include mobile-above {
+        width: 100%;
       }
     }
 
@@ -78,6 +88,10 @@ footer {
         color: var(--font-dark);
         background:  var(--bg-red);
       }
+
+      @include mobile-above {
+        width: 100%;
+      }
     }
   }
 
@@ -88,8 +102,13 @@ footer {
     background: #222;
     padding: rem(20);
 
+    @include mobile-above {
+      flex-direction: column;
+      align-items: center;
+    }
+
     li {
-      padding: rem(20) 0;
+      padding: rem(20) 0;      
     }
 
     a {
@@ -109,6 +128,10 @@ footer {
 
       @include hover {
         color: var(--font-red);
+      }
+
+      @include mobile-above {
+        line-height: 20px;
       }
     }
   }
