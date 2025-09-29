@@ -4,7 +4,7 @@ header {
   display: flex;
   justify-content: space-between;
   background: var(--bg-dark);
-  padding: rem(18) rem(20);
+  padding: rem(18) rem(0) rem(18) rem(20);
 
   @include tablet {
     max-width: rem(768);
@@ -16,7 +16,7 @@ header {
 
   .header-navlist {
     display: flex;
-    gap: rem(20);
+    // gap: rem(20);
 
     @include tablet {
       position: fixed;
@@ -37,6 +37,7 @@ header {
     .nav-link {
       color: var(--font-light);
       text-align: center;
+      padding: rem(20);
 
       font-family: Oswald, sans-serif;
       font-size: rem(16);
