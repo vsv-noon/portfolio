@@ -1,6 +1,7 @@
 $desktop: rem(1440);
 $desktop-under: rem(1439);
 $tablet: rem(768);
+$tablet-under: rem(720);
 $mobile: rem(380);
 
 @mixin tablet-above {
@@ -11,6 +12,12 @@ $mobile: rem(380);
 
 @mixin tablet {
   @media (max-width: $tablet) {
+    @content;
+  }
+}
+
+@mixin mobile-above {
+  @media(max-width: $tablet-under) {
     @content;
   }
 }

@@ -19,6 +19,10 @@
     flex-wrap: wrap;
     justify-content: center;
     gap: rem(40);
+
+    @include tablet {
+      gap: rem(20);
+    }
   }
 
   .price-card {

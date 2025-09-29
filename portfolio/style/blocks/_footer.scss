@@ -10,12 +10,15 @@ footer {
   }
 
   .contact-form {
+    width: 100%;
     display: flex;
+    justify-content: center;
     gap: rem(8);
     padding: rem(20);
 
     input[type="text"] {
-      width: rem(380);
+      // width: rem(380);
+      width: 27.2%;
       padding: rem(18) rem(12);
       border: rem(1) solid var(--bg-dark);
 
@@ -29,6 +32,10 @@ footer {
 
       @include hover {
         border: rem(1) solid var(--bg-red);
+      }
+
+      @include tablet-above {
+        // width: 40%;
       }
 
       @include tablet {

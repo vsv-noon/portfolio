@@ -31,10 +31,22 @@ html {
   line-height: 8.25rem;
   text-transform: uppercase;
 }
+@media (max-width: 89.9375rem) {
+  .h1 {
+    font-size: 4.75rem;
+    line-height: 5.625rem;
+  }
+}
 @media (max-width: 48rem) {
   .h1 {
     font-size: 4.25rem;
     line-height: 5rem;
+  }
+}
+@media (max-width: 45rem) {
+  .h1 {
+    font-size: 3.625rem;
+    line-height: 3.75rem;
   }
 }
 @media (max-width: 23.75rem) {
@@ -81,7 +93,7 @@ header {
 }
 @media (max-width: 48rem) {
   header {
-    max-width: 48rem;
+    padding-right: 1.25rem;
   }
 }
 header .header-logo {
@@ -171,60 +183,86 @@ header .burger-button.menu-active::after {
 }
 
 #hero {
+  position: relative;
   margin: 0 auto;
   max-width: 90rem;
-  padding-right: 1.25rem;
   background: var(--bg-dark);
   color: var(--font-light);
   display: flex;
   justify-content: space-between;
+  padding: 3.75rem 1.25rem;
 }
 #hero #img-10 {
-  margin-top: 20rem;
+  margin-top: 16.25rem;
 }
 @media (max-width: 89.9375rem) {
   #hero #img-10 {
     display: none;
   }
 }
-@media (max-width: 48rem) {
+@media (max-width: 45rem) {
   #hero {
-    max-width: 48rem;
+    flex-direction: column;
+    justify-content: center;
   }
 }
-#hero .copyright {
-  position: relative;
-  height: 53.875rem;
-  width: 3.75rem;
-}
-#hero .copyright .copyright-text {
+#hero .hero-badge {
   position: absolute;
-  bottom: 0;
   left: 0;
-  transform-origin: 0 0;
-  transform: rotate(270deg);
-  display: inline-block;
-  white-space: nowrap;
+  top: 58%;
+  transform: translateY(-50%);
+  height: 100%;
   /* body/small */
   font-family: Mulish;
   font-size: 0.75rem;
   font-style: normal;
   font-weight: 500;
   line-height: 60px; /* 133.333% */
+  display: flex;
+  flex-direction: column;
 }
-#hero .copyright .copyright-text span {
-  display: inline-block;
-  width: 33.5rem;
-  border: 1px solid #fff;
-  margin: 0 0.625rem;
+@media (max-width: 45rem) {
+  #hero .hero-badge {
+    display: none;
+  }
+}
+#hero .hero-badge .year {
+  writing-mode: sideways-lr;
+}
+#hero .hero-badge .dash {
+  position: relative;
+  height: 65%;
+}
+@media (max-width: 48rem) {
+  #hero .hero-badge .dash {
+    height: 60%;
+  }
+}
+#hero .hero-badge .dash::after {
+  position: absolute;
+  top: 2%;
+  left: 50%;
+  content: "";
+  background: #fff;
+  height: 95%;
+  width: 0.0625rem;
+}
+#hero .hero-badge .award {
+  writing-mode: sideways-lr;
 }
 #hero .hero-info {
-  max-width: 46.25rem;
+  width: 59%;
   display: flex;
   flex-direction: column;
   justify-content: start;
   align-items: start;
-  padding-top: 10rem;
+  padding-top: 6.25rem;
+  padding-left: 5rem;
+}
+@media (max-width: 45rem) {
+  #hero .hero-info {
+    width: 100%;
+  }
 }
 #hero .hero-info .hero-advert-block {
   display: flex;
@@ -275,6 +313,11 @@ header .burger-button.menu-active::after {
   font-weight: 400;
   transition: all 0.3s ease-in-out;
 }
+@media (max-width: 45rem) {
+  #hero .btn-scroll-down {
+    display: none;
+  }
+}
 #hero .btn-scroll-down svg {
   transition: all 0.3s ease-in-out;
   stroke: var(--font-light);
@@ -292,10 +335,24 @@ header .burger-button.menu-active::after {
   flex-direction: column;
   justify-content: space-between;
   align-items: end;
-  padding: 3.75rem 0;
+}
+@media (max-width: 89.9375rem) {
+  #hero .hero-greeting {
+    width: 33%;
+  }
+}
+@media (max-width: 45rem) {
+  #hero .hero-greeting {
+    width: 100%;
+  }
 }
 #hero .hero-greeting img {
-  width: 17.5rem;
+  max-width: 100%;
+}
+@media (max-width: 89.9375rem) {
+  #hero .hero-greeting img {
+    max-width: 92%;
+  }
 }
 #hero p {
   max-width: 13.75rem;
@@ -318,9 +375,24 @@ header .burger-button.menu-active::after {
 #about .about-left,
 #about .about-center,
 #about .about-right {
+  max-width: 33%;
   display: flex;
   flex-direction: column;
   gap: 2.5rem;
+}
+@media (max-width: 89.9375rem) {
+  #about .about-left,
+  #about .about-center,
+  #about .about-right {
+    max-width: 30%;
+  }
+}
+@media (max-width: 48rem) {
+  #about .about-left,
+  #about .about-center,
+  #about .about-right {
+    max-width: 100%;
+  }
 }
 #about .about-left-text {
   display: flex;
@@ -342,11 +414,6 @@ header .burger-button.menu-active::after {
   max-width: 90rem;
   background: #222;
   overflow: hidden;
-}
-@media (max-width: 48rem) {
-  #portfolio {
-    max-width: 48rem;
-  }
 }
 #portfolio .h2 {
   color: #fff;
@@ -386,6 +453,11 @@ header .burger-button.menu-active::after {
   flex-wrap: wrap;
   justify-content: center;
   gap: 2.5rem;
+}
+@media (max-width: 48rem) {
+  #price .price-block {
+    gap: 1.25rem;
+  }
 }
 #price .price-card {
   border: 1px solid var(--bg-dark);
@@ -478,6 +550,7 @@ header .burger-button.menu-active::after {
 @media (max-width: 48rem) {
   #faq .faq-text {
     width: 100%;
+    margin-bottom: 2.5rem;
   }
 }
 #faq .faq-accordion {
@@ -519,12 +592,14 @@ footer .h3 {
   margin: 2.5rem 0 0rem 0;
 }
 footer .contact-form {
+  width: 100%;
   display: flex;
+  justify-content: center;
   gap: 0.5rem;
   padding: 1.25rem;
 }
 footer .contact-form input[type=text] {
-  width: 23.75rem;
+  width: 27.2%;
   padding: 1.125rem 0.75rem;
   border: 0.0625rem solid var(--bg-dark);
   font-family: Oswald;

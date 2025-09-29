@@ -7,18 +7,17 @@ header {
   padding: rem(18) rem(0) rem(18) rem(20);
 
   @include tablet {
-    max-width: rem(768);
+    padding-right: rem(20);
   }
 
   .header-logo {
     z-index: 2;
   }
 
-  .header-navlist {
+  .header-navlist {    
     display: flex;
-    // gap: rem(20);
 
-    @include tablet {
+    @include tablet {      
       position: fixed;
       top: 0;
       right: -100vw;

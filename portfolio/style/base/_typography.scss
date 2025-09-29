@@ -6,9 +6,19 @@
   line-height: rem(132);
   text-transform: uppercase;
 
+  @include tablet-above {
+    font-size: rem(76);
+    line-height: rem(90);
+  }
+
   @include tablet {
     font-size: rem(68);
     line-height: rem(80);
+  }
+
+  @include mobile-above {
+    font-size: rem(58);
+    line-height: rem(60);
   }
 
   @include mobile {
