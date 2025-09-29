@@ -672,7 +672,7 @@ header .header-container .burger-button.menu-active::after {
   border-bottom: 0.0625rem solid #fff;
 }
 #faq .faq-container .faq-accordion .p-accordion {
-  margin-bottom: 0.9375rem;
+  margin-bottom: 1.0625rem;
 }
 #faq .faq-container .faq-accordion .hidden {
   display: none;
@@ -733,7 +733,10 @@ footer .contact-form-container .contact-form input[type=text] {
 footer .contact-form-container .contact-form .input-name {
   color: #989898;
 }
-footer .contact-form-container .contact-form .input-phone {
+footer .contact-form-container .contact-form .input-phone::-moz-placeholder {
+  color: #222;
+}
+footer .contact-form-container .contact-form .input-phone::placeholder {
   color: #222;
 }
 footer .contact-form-container .contact-form button {
