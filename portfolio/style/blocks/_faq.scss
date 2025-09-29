@@ -32,8 +32,9 @@
     }
 
     .accordion-btn {
+
       position: relative;
-      margin: rem(18) 0;
+      padding: rem(18) 0;
       cursor: pointer;
       transition: all 0.3s ease-in-out;
 
@@ -64,7 +65,13 @@
     
     .accordion-btn.accordion-is-open::after {
       transform: translateY(0) rotate(0deg);
+    }
 
+    @include hover {
+      .accordion-btn:hover::before,
+      .accordion-btn:hover::after {
+        background: var(--bg-red);
+      }
     }
 
     .faq-accordion-item {
