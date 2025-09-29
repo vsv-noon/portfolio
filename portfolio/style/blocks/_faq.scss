@@ -31,7 +31,8 @@
       width: 100%;
     }
 
-    .h3 {
+    .accordion-btn {
+      position: relative;
       margin: rem(18) 0;
       cursor: pointer;
       transition: all 0.3s ease-in-out;
@@ -39,6 +40,31 @@
       @include hover {
         color: var(--font-red);
       }
+    }
+    .accordion-btn::before {
+      position: absolute;
+      right: 0;
+      top: 50%;
+      content: '';
+      width: rem(16);
+      height: rem(1);
+      background: #fff;
+    }
+
+    .accordion-btn::after {
+      position: absolute;
+      right: 0;
+      top: 50%;
+      content: '';
+      width: rem(16);
+      height: rem(1);
+      background: #fff;
+      transform: translateY(0) rotate(90deg);
+    }
+    
+    .accordion-btn.accordion-is-open::after {
+      transform: translateY(0) rotate(0deg);
+
     }
 
     .faq-accordion-item {

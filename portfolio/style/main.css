@@ -589,15 +589,38 @@ header .burger-button.menu-active::after {
     width: 100%;
   }
 }
-#faq .faq-accordion .h3 {
+#faq .faq-accordion .accordion-btn {
+  position: relative;
   margin: 1.125rem 0;
   cursor: pointer;
   transition: all 0.3s ease-in-out;
 }
 @media (hover: hover) and (pointer: fine) {
-  #faq .faq-accordion .h3:hover {
+  #faq .faq-accordion .accordion-btn:hover {
     color: var(--font-red);
   }
+}
+#faq .faq-accordion .accordion-btn::before {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  content: "";
+  width: 1rem;
+  height: 0.0625rem;
+  background: #fff;
+}
+#faq .faq-accordion .accordion-btn::after {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  content: "";
+  width: 1rem;
+  height: 0.0625rem;
+  background: #fff;
+  transform: translateY(0) rotate(90deg);
+}
+#faq .faq-accordion .accordion-btn.accordion-is-open::after {
+  transform: translateY(0) rotate(0deg);
 }
 #faq .faq-accordion .faq-accordion-item {
   border-bottom: 0.0625rem solid #fff;
