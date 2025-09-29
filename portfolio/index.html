@@ -19,342 +19,363 @@
   </head>
   <body>
     <header>
-      <div class="header-logo">
-        <img src="./assets/icons/logo.png" alt="logo" />
+      <div class="header-container">
+        <div class="header-logo">
+          <img src="./assets/icons/logo.png" alt="logo" />
+        </div>
+        <nav class="header-nav">
+          <ul class="header-navlist">
+            <li class="header-navlist-item">
+              <a class="nav-link" href="#about">about me</a>
+            </li>
+            <li class="header-navlist-item">
+              <a class="nav-link" href="#portfolio">portfolio</a>
+            </li>
+            <li class="header-navlist-item">
+              <a class="nav-link" href="#price">price</a>
+            </li>
+            <li class="header-navlist-item">
+              <a class="nav-link" href="#faq">faq</a>
+            </li>
+            <li class="header-navlist-item">
+              <a class="nav-link" href="#contacts">contacts</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="burger-button"></div>
       </div>
-      <nav class="header-nav">
-        <ul class="header-navlist">
-          <li class="header-navlist-item">
-            <a class="nav-link" href="#about">about me</a>
-          </li>
-          <li class="header-navlist-item">
-            <a class="nav-link" href="#portfolio">portfolio</a>
-          </li>
-          <li class="header-navlist-item">
-            <a class="nav-link" href="#price">price</a>
-          </li>
-          <li class="header-navlist-item">
-            <a class="nav-link" href="#faq">faq</a>
-          </li>
-          <li class="header-navlist-item">
-            <a class="nav-link" href="#contacts">contacts</a>
-          </li>
-        </ul>
-      </nav>
-      <div class="burger-button"></div>
     </header>
     <main>
       <section id="hero">
-        <div class="hero-badge">
-          <span class="award">Best Photographer by MAX</span>
-          <span class="dash"></span>
-          <span class="year">2025</span>
-        </div>
-
-        <div class="hero-info">
-          <div class="hero-advert-block">
-            <div class="hero-advert">
-              <p class="hero-advert-number">+ 487</p>
-              <p class="hero-advert-text">Photo sessions</p>
-            </div>
-            <div class="hero-advert">
-              <p class="hero-advert-number">+ 356</p>
-              <p class="hero-advert-text">Satisfied clients</p>
-            </div>
+        <div class="hero-container">
+          <div class="hero-badge">
+            <span class="award">Best Photographer by MAX</span>
+            <span class="dash"></span>
+            <span class="year">2025</span>
           </div>
 
-          <h1 class="h1">Professional photographer</h1>
-          <h3 class="h3">Capture the Moment. Tell Your Story.</h3>
-          <button class="btn-scroll-down">
-            Scroll down
-            <svg
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                d="M12 5V19"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-              <path
-                d="M19 12L12 19L5 12"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-            </svg>
-          </button>
-        </div>
-        <img
-          id="img-10"
-          src="./assets/images/png/img-10.png"
-          alt="img"
-          width="220"
-          height="220"
-        />
-        <div class="hero-greeting">
-          <img src="./assets/images/png/img-11.png" alt="Vera" />
-          <p class="p">
-            Hi! I’m Vera, a photographer. For me, photography is more than just
-            an image.
-          </p>
-        </div>
-      </section>
-      <section id="about">
-        <div class="about-left">
+          <div class="hero-info">
+            <div class="hero-advert-block">
+              <div class="hero-advert">
+                <p class="hero-advert-number">+ 487</p>
+                <p class="hero-advert-text">Photo sessions</p>
+              </div>
+              <div class="hero-advert">
+                <p class="hero-advert-number">+ 356</p>
+                <p class="hero-advert-text">Satisfied clients</p>
+              </div>
+            </div>
+
+            <h1 class="h1">Professional photographer</h1>
+            <h3 class="h3">Capture the Moment. Tell Your Story.</h3>
+            <button class="btn-scroll-down">
+              Scroll down
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12 5V19"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M19 12L12 19L5 12"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
           <img
-            src="./assets/images/png/image-photographer-1.png"
-            alt="photographer"
+            id="img-10"
+            src="./assets/images/png/img-10.png"
+            alt="img"
+            width="220"
+            height="220"
           />
-          <div class="about-left-text">
-            <h2 class="h2">about me</h2>
+          <div class="hero-greeting">
+            <img src="./assets/images/png/img-11.png" alt="Vera" />
             <p class="p">
-              Hi! I’m Vera, a photographer with 5 years of experience. For me,
-              photography is more than just an image. It’s a way to feel the
-              moment, capture the atmosphere, and freeze time. I work with
-              people, stories, and emotions.
+              Hi! I’m Vera, a photographer. For me, photography is more than
+              just an image.
             </p>
           </div>
         </div>
-        <div class="about-center">
-          <p class="p">
-            I shoot all across Europe. I love natural light, genuine emotions,
-            and beautiful details. Each shot is a small piece of art. My goal is
-            to create timeless images that tell your unique story.
-          </p>
-          <img
-            src="./assets/images/png/image-photographer-2.png"
-            alt="photographer"
-          />
-        </div>
-        <div class="about-right">
-          <img
-            src="./assets/images/png/image-photographer-3.png"
-            alt="photographer"
-          />
-          <p class="p">Seeing with heart. Shooting with soul.</p>
+      </section>
+      <section id="about">
+        <div class="about-container">
+          <div class="about-left">
+            <img
+              src="./assets/images/png/image-photographer-1.png"
+              alt="photographer"
+            />
+            <div class="about-left-text">
+              <h2 class="h2">about me</h2>
+              <p class="p">
+                Hi! I’m Vera, a photographer with 5 years of experience. For me,
+                photography is more than just an image. It’s a way to feel the
+                moment, capture the atmosphere, and freeze time. I work with
+                people, stories, and emotions.
+              </p>
+            </div>
+          </div>
+          <div class="about-center">
+            <p class="p">
+              I shoot all across Europe. I love natural light, genuine emotions,
+              and beautiful details. Each shot is a small piece of art. My goal
+              is to create timeless images that tell your unique story.
+            </p>
+            <img
+              src="./assets/images/png/image-photographer-2.png"
+              alt="photographer"
+            />
+          </div>
+          <div class="about-right">
+            <img
+              src="./assets/images/png/image-photographer-3.png"
+              alt="photographer"
+            />
+            <p class="p">Seeing with heart. Shooting with soul.</p>
+          </div>
         </div>
       </section>
       <section id="portfolio">
-        <h2 class="h2">my portfolio</h2>
-        <p class="p">
-          Every shoot is a story. Here you’ll find portraits, love stories,
-          family sessions, and more.
-        </p>
-        <div class="portfolio-images">
-          <div id="img-20" class="tile">
-            <img src="./assets/images/png/img-20.png" alt="img" />
-          </div>
-          <div id="img-17" class="tile">
-            <img src="./assets/images/png/img-17.png" alt="img" />
-          </div>
-          <div id="img-15" class="tile">
-            <img src="./assets/images/png/img-15.png" alt="img" />
-          </div>
-          <div id="img-2" class="tile">
-            <img src="./assets/images/png/img-2.png" alt="img" />
-          </div>
-          <div id="img-5" class="tile">
-            <img src="./assets/images/png/img-5.png" alt="img" />
-          </div>
-          <div id="img-7" class="tile">
-            <img src="./assets/images/png/img-7.png" alt="img" />
+        <div class="portfolio-container">
+          <h2 class="h2">my portfolio</h2>
+          <p class="p">
+            Every shoot is a story. Here you’ll find portraits, love stories,
+            family sessions, and more.
+          </p>
+          <div class="portfolio-images">
+            <div id="img-20" class="tile">
+              <img src="./assets/images/png/img-20.png" alt="img" />
+            </div>
+            <div id="img-17" class="tile">
+              <img src="./assets/images/png/img-17.png" alt="img" />
+            </div>
+            <div id="img-15" class="tile">
+              <img src="./assets/images/png/img-15.png" alt="img" />
+            </div>
+            <div id="img-2" class="tile">
+              <img src="./assets/images/png/img-2.png" alt="img" />
+            </div>
+            <div id="img-5" class="tile">
+              <img src="./assets/images/png/img-5.png" alt="img" />
+            </div>
+            <div id="img-7" class="tile">
+              <img src="./assets/images/png/img-7.png" alt="img" />
+            </div>
           </div>
         </div>
       </section>
       <section id="price">
-        <div class="price-text">
-          <h2 class="h2">Packages & Pricing</h2>
-          <p class="p p-price">
-            Choose the package that suits your story. All options are
-            customizable to your needs.
-          </p>
-        </div>
-        <ul class="price-block">
-          <li class="price-card">
-            <div class="price-card-top">
-              <h3 class="h3">Mini</h3>
-              <ul class="ul-card">
-                <li class="p">Up to 1 hour of shooting</li>
-                <li class="p">1 outfit / 1 location</li>
-                <li class="p">20 edited photos</li>
-                <li class="p">Online gallery</li>
-                <li class="p">Delivery within 7 days</li>
-              </ul>
-              <div>€150</div>
-            </div>
-            <div class="">
-              <p class="p p-advise">For short sessions and quick results</p>
-              <button class="btn-price-card">Book now</button>
-            </div>
-          </li>
+        <div class="price-container">
+          <div class="price-text">
+            <h2 class="h2">Packages & Pricing</h2>
+            <p class="p p-price">
+              Choose the package that suits your story. All options are
+              customizable to your needs.
+            </p>
+          </div>
+          <ul class="price-block">
+            <li class="price-card">
+              <div class="price-card-top">
+                <h3 class="h3">Mini</h3>
+                <ul class="ul-card">
+                  <li class="p">Up to 1 hour of shooting</li>
+                  <li class="p">1 outfit / 1 location</li>
+                  <li class="p">20 edited photos</li>
+                  <li class="p">Online gallery</li>
+                  <li class="p">Delivery within 7 days</li>
+                </ul>
+                <div>€150</div>
+              </div>
+              <div class="">
+                <p class="p p-advise">For short sessions and quick results</p>
+                <button class="btn-price-card">Book now</button>
+              </div>
+            </li>
 
-          <li class="price-card">
-            <div class="price-card-top">
-              <h3 class="h3">Classic</h3>
-              <ul class="ul-card">
-                <li class="p">Up to 2 hours of shooting</li>
-                <li class="p">2 outfits / 2 locations</li>
-                <li class="p">40+ edited photos</li>
-                <li class="p">Online gallery</li>
-                <li class="p">Pre-shoot consultation</li>
-                <li class="p">Posing guidance</li>
-                <li class="p">Delivery within 10 days</li>
-              </ul>
-              <div>€280</div>
-            </div>
-            <div class="">
-              <p class="p p-advise">
-                Perfect for couples, portraits, or lifestyle
-              </p>
-              <button class="btn-price-card">Book now</button>
-            </div>
-          </li>
-          <li class="price-card">
-            <div class="price-card-top">
-              <h3 class="h3">Story</h3>
-              <ul class="ul-card">
-                <li class="p">Up to 4 hours of shooting</li>
-                <li class="p">3–4 outfits and locations</li>
-                <li class="p">80+ edited photos</li>
-                <li class="p">Online gallery + backup link</li>
-                <li class="p">Custom route planning</li>
-                <li class="p">Moodboard and styling help</li>
-                <li class="p">Includes breaks and travel time</li>
-                <li class="p">Delivery within 14 days</li>
-              </ul>
-              <div>€450</div>
-            </div>
-            <div class="">
-              <p class="p p-advise">For when you want to capture everything</p>
-              <button class="btn-price-card">Book now</button>
-            </div>
-          </li>
-          <li class="price-card">
-            <div class="price-card-top">
-              <h3 class="h3">Wedding</h3>
-              <ul class="ul-card">
-                <li class="p">Up to 8 hours of shooting</li>
-                <li class="p">All key moments covered</li>
-                <li class="p">250+ artistically edited photos</li>
-                <li class="p">Custom timeline planning</li>
-                <li class="p">Online gallery + USB drive</li>
-                <li class="p">Delivery within 21 days</li>
-                <li class="p">Extras: photo album, prints</li>
-                <li class="p">Optional second-day shoot</li>
-              </ul>
-              <div>€900</div>
-            </div>
-            <div class="">
-              <p class="p p-advise">Full-day or partial wedding coverage</p>
-              <button class="btn-price-card">Book now</button>
-            </div>
-          </li>
-        </ul>
+            <li class="price-card">
+              <div class="price-card-top">
+                <h3 class="h3">Classic</h3>
+                <ul class="ul-card">
+                  <li class="p">Up to 2 hours of shooting</li>
+                  <li class="p">2 outfits / 2 locations</li>
+                  <li class="p">40+ edited photos</li>
+                  <li class="p">Online gallery</li>
+                  <li class="p">Pre-shoot consultation</li>
+                  <li class="p">Posing guidance</li>
+                  <li class="p">Delivery within 10 days</li>
+                </ul>
+                <div>€280</div>
+              </div>
+              <div class="">
+                <p class="p p-advise">
+                  Perfect for couples, portraits, or lifestyle
+                </p>
+                <button class="btn-price-card">Book now</button>
+              </div>
+            </li>
+            <li class="price-card">
+              <div class="price-card-top">
+                <h3 class="h3">Story</h3>
+                <ul class="ul-card">
+                  <li class="p">Up to 4 hours of shooting</li>
+                  <li class="p">3–4 outfits and locations</li>
+                  <li class="p">80+ edited photos</li>
+                  <li class="p">Online gallery + backup link</li>
+                  <li class="p">Custom route planning</li>
+                  <li class="p">Moodboard and styling help</li>
+                  <li class="p">Includes breaks and travel time</li>
+                  <li class="p">Delivery within 14 days</li>
+                </ul>
+                <div>€450</div>
+              </div>
+              <div class="">
+                <p class="p p-advise">
+                  For when you want to capture everything
+                </p>
+                <button class="btn-price-card">Book now</button>
+              </div>
+            </li>
+            <li class="price-card">
+              <div class="price-card-top">
+                <h3 class="h3">Wedding</h3>
+                <ul class="ul-card">
+                  <li class="p">Up to 8 hours of shooting</li>
+                  <li class="p">All key moments covered</li>
+                  <li class="p">250+ artistically edited photos</li>
+                  <li class="p">Custom timeline planning</li>
+                  <li class="p">Online gallery + USB drive</li>
+                  <li class="p">Delivery within 21 days</li>
+                  <li class="p">Extras: photo album, prints</li>
+                  <li class="p">Optional second-day shoot</li>
+                </ul>
+                <div>€900</div>
+              </div>
+              <div class="">
+                <p class="p p-advise">Full-day or partial wedding coverage</p>
+                <button class="btn-price-card">Book now</button>
+              </div>
+            </li>
+          </ul>
+        </div>
       </section>
       <section id="faq">
-        <div class="faq-text">
-          <h2 class="h2">Frequently Asked Questions</h2>
-          <p class="p">Everything You Wanted to Ask (and a Bit More)</p>
+        <div class="faq-container">
+          <div class="faq-text">
+            <h2 class="h2">Frequently Asked Questions</h2>
+            <p class="p">Everything You Wanted to Ask (and a Bit More)</p>
+          </div>
+          <ul class="faq-accordion">
+            <li class="faq-accordion-item">
+              <h3 class="h3 accordion-btn accordion-is-open">
+                How do I book a shoot?
+              </h3>
+              <p class="p p-accordion accordion-panel">
+                Super simple – just message me through any convenient platform
+                (Instagram, Telegram, WhatsApp, or the contact form on this
+                site). We’ll discuss your preferred date, city, and session
+                type. Once confirmed, I’ll reserve the date for you and send
+                over preparation tips.
+              </p>
+            </li>
+            <li class="faq-accordion-item">
+              <h3 class="h3 accordion-btn">
+                Can I choose the location myself?
+              </h3>
+              <p class="p p-accordion accordion-panel hidden">
+                Absolutely! If there’s a special place you love or have in mind
+                — I’m happy to shoot there. If you’re unsure, I can suggest
+                beautiful spots with great lighting and atmosphere, tailored to
+                your vision and mood.
+              </p>
+            </li>
+            <li class="faq-accordion-item">
+              <h3 class="h3 accordion-btn">How long does the shoot take?</h3>
+              <p class="p p-accordion accordion-panel hidden">
+                That depends on the package you choose. On average, sessions
+                last from 1 to 4 hours. We’ll plan the pace and type of shoot
+                together — from relaxed city strolls and love stories to more
+                dynamic or editorial sessions.
+              </p>
+            </li>
+            <li class="faq-accordion-item">
+              <h3 class="h3 accordion-btn">When will I receive the photos?</h3>
+              <p class="p p-accordion accordion-panel hidden">
+                You’ll receive your edited photos within 7–14 days. For event
+                and wedding sessions — up to 30 days. I deliver them in a
+                stylish online gallery, where you can download them in full
+                quality or easily share with friends and family.
+              </p>
+            </li>
+            <li class="faq-accordion-item">
+              <h3 class="h3 accordion-btn">Will you help me pose?</h3>
+              <p class="p p-accordion accordion-panel hidden">
+                Definitely! I’ll guide you gently throughout the session — where
+                to look, how to move, how to relax. The goal is to make you feel
+                comfortable and natural. My approach is relaxed, and I’ll never
+                force awkward poses. The result? Real, expressive, and beautiful
+                photos.
+              </p>
+            </li>
+            <li class="faq-accordion-item">
+              <h3 class="h3 accordion-btn">What should I wear?</h3>
+              <p class="p p-accordion accordion-panel hidden">
+                After booking, I’ll send you a style guide with suggestions for
+                colors, textures, and combinations. The most important thing is
+                that you feel confident in your outfit. I’m also happy to help
+                you coordinate looks or plan something cohesive for couples or
+                groups.
+              </p>
+            </li>
+            <li class="faq-accordion-item">
+              <h3 class="h3 accordion-btn">Do you retouch the photos?</h3>
+              <p class="p p-accordion accordion-panel hidden">
+                Yes, all photos are color-corrected and lightly retouched. My
+                editing style is clean and natural — no overdone filters or fake
+                skin. Just you, at your best. Extra retouching is available upon
+                request.
+              </p>
+            </li>
+            <li class="faq-accordion-item">
+              <h3 class="h3 accordion-btn">Can I get the raw files?</h3>
+              <p class="p p-accordion accordion-panel hidden">
+                I don’t deliver RAW files. My work includes not only shooting,
+                but also careful selection and editing to create a complete and
+                polished result. You’ll receive only the best images, ready for
+                printing, sharing, or publishing.
+              </p>
+            </li>
+          </ul>
         </div>
-        <ul class="faq-accordion">
-          <li class="faq-accordion-item">
-            <h3 class="h3 accordion-btn accordion-is-open">
-              How do I book a shoot?
-            </h3>
-            <p class="p p-accordion accordion-panel">
-              Super simple – just message me through any convenient platform
-              (Instagram, Telegram, WhatsApp, or the contact form on this site).
-              We’ll discuss your preferred date, city, and session type. Once
-              confirmed, I’ll reserve the date for you and send over preparation
-              tips.
-            </p>
-          </li>
-          <li class="faq-accordion-item">
-            <h3 class="h3 accordion-btn">Can I choose the location myself?</h3>
-            <p class="p p-accordion accordion-panel hidden">
-              Absolutely! If there’s a special place you love or have in mind —
-              I’m happy to shoot there. If you’re unsure, I can suggest
-              beautiful spots with great lighting and atmosphere, tailored to
-              your vision and mood.
-            </p>
-          </li>
-          <li class="faq-accordion-item">
-            <h3 class="h3 accordion-btn">How long does the shoot take?</h3>
-            <p class="p p-accordion accordion-panel hidden">
-              That depends on the package you choose. On average, sessions last
-              from 1 to 4 hours. We’ll plan the pace and type of shoot together
-              — from relaxed city strolls and love stories to more dynamic or
-              editorial sessions.
-            </p>
-          </li>
-          <li class="faq-accordion-item">
-            <h3 class="h3 accordion-btn">When will I receive the photos?</h3>
-            <p class="p p-accordion accordion-panel hidden">
-              You’ll receive your edited photos within 7–14 days. For event and
-              wedding sessions — up to 30 days. I deliver them in a stylish
-              online gallery, where you can download them in full quality or
-              easily share with friends and family.
-            </p>
-          </li>
-          <li class="faq-accordion-item">
-            <h3 class="h3 accordion-btn">Will you help me pose?</h3>
-            <p class="p p-accordion accordion-panel hidden">
-              Definitely! I’ll guide you gently throughout the session — where
-              to look, how to move, how to relax. The goal is to make you feel
-              comfortable and natural. My approach is relaxed, and I’ll never
-              force awkward poses. The result? Real, expressive, and beautiful
-              photos.
-            </p>
-          </li>
-          <li class="faq-accordion-item">
-            <h3 class="h3 accordion-btn">What should I wear?</h3>
-            <p class="p p-accordion accordion-panel hidden">
-              After booking, I’ll send you a style guide with suggestions for
-              colors, textures, and combinations. The most important thing is
-              that you feel confident in your outfit. I’m also happy to help you
-              coordinate looks or plan something cohesive for couples or groups.
-            </p>
-          </li>
-          <li class="faq-accordion-item">
-            <h3 class="h3 accordion-btn">Do you retouch the photos?</h3>
-            <p class="p p-accordion accordion-panel hidden">
-              Yes, all photos are color-corrected and lightly retouched. My
-              editing style is clean and natural — no overdone filters or fake
-              skin. Just you, at your best. Extra retouching is available upon
-              request.
-            </p>
-          </li>
-          <li class="faq-accordion-item">
-            <h3 class="h3 accordion-btn">Can I get the raw files?</h3>
-            <p class="p p-accordion accordion-panel hidden">
-              I don’t deliver RAW files. My work includes not only shooting, but
-              also careful selection and editing to create a complete and
-              polished result. You’ll receive only the best images, ready for
-              printing, sharing, or publishing.
-            </p>
-          </li>
-        </ul>
       </section>
     </main>
     <footer>
-      <h3 class="h3">Like my portfolio? Sign up for a shoot!</h3>
-      <div class="contact-form">
-        <input class="input-name" type="text" placeholder="your name" />
-        <input class="input-phone" type="text" placeholder="+1" />
-        <button type="submit">book now</button>
+      <div class="contact-form-container">
+        <h3 class="h3">Like my portfolio? Sign up for a shoot!</h3>
+        <div class="contact-form">
+          <input class="input-name" type="text" placeholder="your name" />
+          <input class="input-phone" type="text" placeholder="+1" />
+          <button type="submit">book now</button>
+        </div>
       </div>
-      <ul id="contacts">
-        <li><a href="">inotaoram</a></li>
-        <li><a href="">telegram</a></li>
-        <li><a href="">whatsapp</a></li>
-        <li><a href="">Europe</a></li>
-        <li><a href="tel:+12349843572">+1 234 9843572</a></li>
-      </ul>
+      <div class="contacts-container">
+        <ul id="contacts">
+          <li><a href="">inotaoram</a></li>
+          <li><a href="">telegram</a></li>
+          <li><a href="">whatsapp</a></li>
+          <li><a href="">Europe</a></li>
+          <li><a href="tel:+12349843572">+1 234 9843572</a></li>
+        </ul>
+      </div>
     </footer>
     <script src="./script/index.js" type="module"></script>
   </body>

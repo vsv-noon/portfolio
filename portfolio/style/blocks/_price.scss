@@ -1,103 +1,104 @@
 #price {
-  margin: 0 auto;
-  max-width: rem(1440);
-  padding: rem(60) rem(20);
-  color: var(--font-dark);
-  
-  .price-text {
-    display: flex;
-    flex-direction: column;
-    gap: rem(12);
-  }
-  
-  .p-price {
-    margin-bottom: rem(40);
-  }
+  .price-container {
+    margin: 0 auto;
+    max-width: rem(1440);
+    padding: rem(60) rem(20);
+    color: var(--font-dark);
 
-  .price-block {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: rem(40);
-
-    @include tablet {
-      gap: rem(20);
+    .price-text {
+      display: flex;
+      flex-direction: column;
+      gap: rem(12);
     }
-  }
 
-  .price-card {
-    border: 1px solid var(--bg-dark);
-    display: flex;
-    width: rem(320);
-    height: rem(500);
-    padding: rem(24);
-    flex-direction: column;
-    justify-content: space-between;
-    transition: all 0.3s ease-in-out;
-    cursor: pointer;
+    .p-price {
+      margin-bottom: rem(40);
+    }
 
-    @include hover {
-      border: 1px solid var(--bg-red);
+    .price-block {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: rem(40);
 
-      .btn-price-card {        
-        color: var(--font-dark);
-        background: var(--bg-red);
+      @include tablet {
+        gap: rem(20);
       }
     }
 
-    .h3 {
+    .price-card {
+      border: 1px solid var(--bg-dark);
+      display: flex;
+      width: rem(320);
+      height: rem(500);
+      padding: rem(24);
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.3s ease-in-out;
+      cursor: pointer;
+
+      @include hover {
+        border: 1px solid var(--bg-red);
+
+        .btn-price-card {
+          color: var(--font-dark);
+          background: var(--bg-red);
+        }
+      }
+
+      .h3 {
+        margin-bottom: rem(12);
+      }
+
+      .p-advise {
+        font-style: italic;
+        line-height: 20px; /* 125% */
+        padding-bottom: rem(10);
+      }
+    }
+
+    .ul-card {
+      display: flex;
+      flex-direction: column;
+      gap: rem(4);
+      padding-left: rem(16);
       margin-bottom: rem(12);
+
+      li {
+        list-style-type: square;
+      }
     }
 
-    .p-advise {
-      font-style: italic;
-      line-height: 20px; /* 125% */
-      padding-bottom: rem(10);
+    .price-card-bottom {
+      display: flex;
+      flex-direction: column;
+      gap: rem(12);
     }
-  }
 
-  .ul-card {
-    display: flex;
-    flex-direction: column;
-    gap: rem(4);
-    padding-left: rem(16);
-    margin-bottom: rem(12);
+    .btn-price-card {
+      display: flex;
+      background: var(--bg-dark);
+      height: rem(60);
+      width: 100%;
+      min-width: rem(200);
+      padding: 0 rem(20);
+      justify-content: center;
+      align-items: center;
+      align-self: stretch;
+      border: transparent;
+      cursor: pointer;
 
-    li {
-      list-style-type: square;
+      color: #fff;
+      text-align: center;
+
+      /* component/base */
+      font-family: Oswald;
+      font-size: rem(16);
+      font-style: normal;
+      font-weight: 400;
+      line-height: 24px; /* 150% */
+      text-transform: uppercase;
+      transition: all 0.3s ease-in-out;
     }
-  }
-
-
-  .price-card-bottom {
-    display: flex;
-    flex-direction: column;
-    gap: rem(12);
-  }
-
-  .btn-price-card {
-    display: flex;
-    background: var(--bg-dark);
-    height: rem(60);
-    width: 100%;
-    min-width: rem(200);
-    padding: 0 rem(20);
-    justify-content: center;
-    align-items: center;
-    align-self: stretch;
-    border: transparent;
-    cursor: pointer;
-
-    color: #fff;
-    text-align: center;
-
-    /* component/base */
-    font-family: Oswald;
-    font-size: rem(16);
-    font-style: normal;
-    font-weight: 400;
-    line-height: 24px; /* 150% */
-    text-transform: uppercase;
-    transition: all 0.3s ease-in-out;
   }
 }

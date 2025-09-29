@@ -1,109 +1,109 @@
 header {
-  margin: 0 auto;
-  max-width: rem(1440);
-  display: flex;
-  justify-content: space-between;
   background: var(--bg-dark);
-  padding: rem(18) rem(0) rem(18) rem(20);
-
-  @include tablet {
-    padding-right: rem(20);
-  }
-
-  .header-logo {
-    z-index: 2;
-  }
-
-  .header-navlist {    
-    display: flex;
-
-    @include tablet {      
-      position: fixed;
-      top: 0;
-      right: -100vw;
-      width: 100vw;
-      height: 100vh;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      background: var(--bg-dark);
-      transition-duration: 0.3s;
-      z-index: 1;
-    }
-
-    
-
-    .nav-link {
-      color: var(--font-light);
-      text-align: center;
-      padding: rem(20);
-
-      font-family: Oswald, sans-serif;
-      font-size: rem(16);
-      font-style: normal;
-      font-weight: 400;
-      line-height: rem(24);
-      text-transform: uppercase;
-      transition: all 0.3s ease-in-out;
-
-      @include hover {
-        color: var(--font-red);
-      }
-    }
-
-  }
-
-  .header-nav .navlist-open {
-    right: 0;
-  }
-
-  .burger-button {
-    display: none;
-    position: relative;
-    width: rem(40);
-    height: rem(21);
-    cursor: pointer;
-    align-items: center;
-    justify-content: end;
-    z-index: 2;
   
-    &::before {
-      content: "";
-      width: 50%;
-      height: rem(2);
-      background: var(--font-light);
-      transform: translateY(rem(4));
-      transition: all 0.3s ease-in-out;
-    }
-
-    &::after {
-      position: absolute;
-      content: "";
-      width: 25%;
-      height: rem(2);
-      background: var(--font-light);
-      transform: translateY(rem(-4));
-      transition: all 0.3s ease-in-out;
-    }
-
-    &.menu-active::before {
-      transform: translateY(0) rotate(45deg);
-    }
-
-    &.menu-active::after {
-      width: 50%;
-      transform: translateY(0) rotate(-45deg);
-    }
-
-    @include hover {
-      &:hover::before,
-      &:hover::after {
-        background: var(--bg-red);
-      }
-    }
+  .header-container {
+    margin: 0 auto;
+    max-width: rem(1440);
+    display: flex;
+    justify-content: space-between;
+    padding: rem(18) rem(0) rem(18) rem(20);
 
     @include tablet {
+      padding-right: rem(20);
+    }
+
+    .header-logo {
+      z-index: 2;
+    }
+
+    .header-navlist {
       display: flex;
+
+      @include tablet {
+        position: fixed;
+        top: 0;
+        right: -100vw;
+        width: 100vw;
+        height: 100vh;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: var(--bg-dark);
+        transition-duration: 0.3s;
+        z-index: 1;
+      }
+
+      .nav-link {
+        color: var(--font-light);
+        text-align: center;
+        padding: rem(20);
+
+        font-family: Oswald, sans-serif;
+        font-size: rem(16);
+        font-style: normal;
+        font-weight: 400;
+        line-height: rem(24);
+        text-transform: uppercase;
+        transition: all 0.3s ease-in-out;
+
+        @include hover {
+          color: var(--font-red);
+        }
+      }
+    }
+
+    .header-nav .navlist-open {
+      right: 0;
+    }
+
+    .burger-button {
+      display: none;
+      position: relative;
+      width: rem(40);
+      height: rem(21);
+      cursor: pointer;
+      align-items: center;
+      justify-content: end;
+      z-index: 2;
+
+      &::before {
+        content: "";
+        width: 50%;
+        height: rem(2);
+        background: var(--font-light);
+        transform: translateY(rem(4));
+        transition: all 0.3s ease-in-out;
+      }
+
+      &::after {
+        position: absolute;
+        content: "";
+        width: 25%;
+        height: rem(2);
+        background: var(--font-light);
+        transform: translateY(rem(-4));
+        transition: all 0.3s ease-in-out;
+      }
+
+      &.menu-active::before {
+        transform: translateY(0) rotate(45deg);
+      }
+
+      &.menu-active::after {
+        width: 50%;
+        transform: translateY(0) rotate(-45deg);
+      }
+
+      @include hover {
+        &:hover::before,
+        &:hover::after {
+          background: var(--bg-red);
+        }
+      }
+
+      @include tablet {
+        display: flex;
+      }
     }
   }
 }
