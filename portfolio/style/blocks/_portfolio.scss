@@ -24,16 +24,54 @@
     display: flex;
     align-items: center;
     gap: rem(20);
-    padding-bottom: rem(122);
 
     @include tablet-above {
       justify-content: center;
     }
 
+    .tile {
+      display: flex;
+      height: rem(654);
+    }
 
+    #img-20 {
+      // width: rem(400);
+      align-items: start;
+    }
+
+    #img-17 {
+      width: rem(280);
+      align-items: center;
+      padding-bottom: rem(40);
+    }
+
+    #img-14 {
+      width: rem(400);
+      align-items: center;
+    }
+    #img-15 {
+      width: rem(220);
+      align-items: center;
+    }
+
+    #img-2 {
+      width: rem(280);
+      align-items: start;
+    }
+
+    #img-5 {
+      width: rem(400);
+      align-items: end;
+    }
+
+    #img-7 {
+      // width: rem(220);
+      align-items: center;
+    }
 
     img {
-      height: 100%;
+      height: auto;
+      object-fit: contain;
     }
   }
 }

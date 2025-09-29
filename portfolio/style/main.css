@@ -451,15 +451,47 @@ header .burger-button.menu-active::after {
   display: flex;
   align-items: center;
   gap: 1.25rem;
-  padding-bottom: 7.625rem;
 }
 @media (max-width: 89.9375rem) {
   #portfolio .portfolio-images {
     justify-content: center;
   }
 }
+#portfolio .portfolio-images .tile {
+  display: flex;
+  height: 40.875rem;
+}
+#portfolio .portfolio-images #img-20 {
+  align-items: start;
+}
+#portfolio .portfolio-images #img-17 {
+  width: 17.5rem;
+  align-items: center;
+  padding-bottom: 2.5rem;
+}
+#portfolio .portfolio-images #img-14 {
+  width: 25rem;
+  align-items: center;
+}
+#portfolio .portfolio-images #img-15 {
+  width: 13.75rem;
+  align-items: center;
+}
+#portfolio .portfolio-images #img-2 {
+  width: 17.5rem;
+  align-items: start;
+}
+#portfolio .portfolio-images #img-5 {
+  width: 25rem;
+  align-items: end;
+}
+#portfolio .portfolio-images #img-7 {
+  align-items: center;
+}
 #portfolio .portfolio-images img {
-  height: 100%;
+  height: auto;
+  -o-object-fit: contain;
+     object-fit: contain;
 }
 
 #price {
