@@ -658,6 +658,7 @@ header .header-container .burger-button.menu-active::after {
   height: 0.0625rem;
   background: #fff;
   transform: translateY(0) rotate(90deg);
+  transition: all 0.3s ease-in-out;
 }
 #faq .faq-container .faq-accordion .accordion-title.is-open::after {
   transform: translateY(0) rotate(0deg);

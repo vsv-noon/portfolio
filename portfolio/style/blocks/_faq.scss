@@ -62,6 +62,7 @@
         height: rem(1);
         background: #fff;
         transform: translateY(0) rotate(90deg);
+        transition: all 0.3s ease-in-out;
       }
 
       .accordion-title.is-open::after {

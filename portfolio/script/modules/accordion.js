@@ -1,7 +1,23 @@
-const accordion = () => {
-  const allAccordionTitles = document.querySelectorAll(".accordion-title");
+const allAccordionTitles = document.querySelectorAll(".accordion-title");
 
-  allAccordionTitles.forEach((title) => {
+const saveAccordionState = (activePanelIndex) => {
+  localStorage.setItem("accordionState", activePanelIndex);
+};
+
+const loadAccordionState = () => {
+  let storedState = localStorage.getItem("accordionState");
+
+  if (storedState !== null) {
+    allAccordionTitles[storedState].classList.add("is-open");
+  } else {
+    allAccordionTitles[0].classList.add("is-open");
+  }
+};
+
+window.addEventListener("DOMContentLoaded", loadAccordionState);
+
+const accordion = () => {
+  allAccordionTitles.forEach((title, index) => {
     title.addEventListener("click", () => {
       if (title.classList.contains("is-open")) {
         title.classList.remove("is-open");
@@ -11,6 +27,7 @@ const accordion = () => {
           titlePlusIsOpen.classList.remove("is-open");
         });
         title.classList.add("is-open");
+        saveAccordionState(index);
       }
     });
   });
