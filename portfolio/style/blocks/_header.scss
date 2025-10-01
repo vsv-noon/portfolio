@@ -1,6 +1,6 @@
 header {
   background: var(--bg-dark);
-  
+
   .header-container {
     margin: 0 auto;
     max-width: rem(1440);
@@ -33,6 +33,11 @@ header {
         z-index: 1;
       }
 
+      .header-navlist-item {
+        width: 100%;
+        display: flex;
+      }
+
       .nav-link {
         color: var(--font-light);
         text-align: center;
@@ -48,6 +53,11 @@ header {
 
         @include hover {
           color: var(--font-red);
+        }
+
+        @include tablet {
+          width: 100%;
+          padding: rem(18);
         }
       }
     }

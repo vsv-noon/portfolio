@@ -119,6 +119,10 @@ header .header-container .header-navlist {
     z-index: 1;
   }
 }
+header .header-container .header-navlist .header-navlist-item {
+  width: 100%;
+  display: flex;
+}
 header .header-container .header-navlist .nav-link {
   color: var(--font-light);
   text-align: center;
@@ -134,6 +138,12 @@ header .header-container .header-navlist .nav-link {
 @media (hover: hover) and (pointer: fine) {
   header .header-container .header-navlist .nav-link:hover {
     color: var(--font-red);
+  }
+}
+@media (max-width: 48rem) {
+  header .header-container .header-navlist .nav-link {
+    width: 100%;
+    padding: 1.125rem;
   }
 }
 header .header-container .header-nav .navlist-open {
