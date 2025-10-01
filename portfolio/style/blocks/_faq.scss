@@ -33,7 +33,7 @@
         width: 100%;
       }
 
-      .accordion-btn {
+      .accordion-title {
         position: relative;
         padding: rem(18) 0;
         cursor: pointer;
@@ -43,7 +43,7 @@
           color: var(--font-red);
         }
       }
-      .accordion-btn::before {
+      .accordion-title::before {
         position: absolute;
         right: 0;
         top: 50%;
@@ -53,7 +53,7 @@
         background: #fff;
       }
 
-      .accordion-btn::after {
+      .accordion-title::after {
         position: absolute;
         right: 0;
         top: 50%;
@@ -64,28 +64,33 @@
         transform: translateY(0) rotate(90deg);
       }
 
-      .accordion-btn.accordion-is-open::after {
+      .accordion-title.is-open::after {
         transform: translateY(0) rotate(0deg);
       }
 
       @include hover {
-        .accordion-btn:hover::before,
-        .accordion-btn:hover::after {
+        .accordion-title:hover::before,
+        .accordion-title:hover::after {
           background: var(--bg-red);
         }
       }
 
-      .faq-accordion-item {
+      .accordion-title + .accordion-content {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+        padding: 0 rem(27) 0 0;
+      }
+
+      .accordion-title.is-open + .accordion-content {
+        max-height: 500px;
+        padding: 0 rem(27) rem(17) 0;
+      }
+
+      .accordion-item {
         border-bottom: rem(1) solid #fff;
       }
 
-      .p-accordion {
-        margin-bottom: rem(17);
-      }
-
-      .hidden {
-        display: none;
-      }
     }
   }
 }

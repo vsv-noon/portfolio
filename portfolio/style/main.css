@@ -629,18 +629,18 @@ header .header-container .burger-button.menu-active::after {
     width: 100%;
   }
 }
-#faq .faq-container .faq-accordion .accordion-btn {
+#faq .faq-container .faq-accordion .accordion-title {
   position: relative;
   padding: 1.125rem 0;
   cursor: pointer;
   transition: all 0.3s ease-in-out;
 }
 @media (hover: hover) and (pointer: fine) {
-  #faq .faq-container .faq-accordion .accordion-btn:hover {
+  #faq .faq-container .faq-accordion .accordion-title:hover {
     color: var(--font-red);
   }
 }
-#faq .faq-container .faq-accordion .accordion-btn::before {
+#faq .faq-container .faq-accordion .accordion-title::before {
   position: absolute;
   right: 0;
   top: 50%;
@@ -649,7 +649,7 @@ header .header-container .burger-button.menu-active::after {
   height: 0.0625rem;
   background: #fff;
 }
-#faq .faq-container .faq-accordion .accordion-btn::after {
+#faq .faq-container .faq-accordion .accordion-title::after {
   position: absolute;
   right: 0;
   top: 50%;
@@ -659,23 +659,27 @@ header .header-container .burger-button.menu-active::after {
   background: #fff;
   transform: translateY(0) rotate(90deg);
 }
-#faq .faq-container .faq-accordion .accordion-btn.accordion-is-open::after {
+#faq .faq-container .faq-accordion .accordion-title.is-open::after {
   transform: translateY(0) rotate(0deg);
 }
 @media (hover: hover) and (pointer: fine) {
-  #faq .faq-container .faq-accordion:hover .accordion-btn:hover::before,
-  #faq .faq-container .faq-accordion:hover .accordion-btn:hover::after {
+  #faq .faq-container .faq-accordion:hover .accordion-title:hover::before,
+  #faq .faq-container .faq-accordion:hover .accordion-title:hover::after {
     background: var(--bg-red);
   }
 }
-#faq .faq-container .faq-accordion .faq-accordion-item {
+#faq .faq-container .faq-accordion .accordion-title + .accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+  padding: 0 1.6875rem 0 0;
+}
+#faq .faq-container .faq-accordion .accordion-title.is-open + .accordion-content {
+  max-height: 500px;
+  padding: 0 1.6875rem 1.0625rem 0;
+}
+#faq .faq-container .faq-accordion .accordion-item {
   border-bottom: 0.0625rem solid #fff;
-}
-#faq .faq-container .faq-accordion .p-accordion {
-  margin-bottom: 1.0625rem;
-}
-#faq .faq-container .faq-accordion .hidden {
-  display: none;
 }
 
 footer .contact-form-container {
