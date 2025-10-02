@@ -23,14 +23,32 @@ html {
   height: 100%;
   opacity: 0;
   visibility: hidden;
+  transition: all 0.5s linear;
 }
 
 .overlay-on {
   opacity: 1;
   visibility: visible;
   background: var(--bg-overlay);
+  overflow: hidden;
 }
 
+@keyframes opacityOn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes opacityOff {
+  100% {
+    opacity: 1;
+  }
+  0% {
+    opacity: 0;
+  }
+}
 :root {
   --bg-dark: rgba(34, 34, 34, 1);
   --font-dark: rgba(34, 34, 34, 1);
@@ -609,6 +627,7 @@ header .header-container .burger-button.menu-active::after {
   align-self: stretch;
   border: transparent;
   cursor: pointer;
+  z-index: 5;
   color: #fff;
   text-align: center;
   /* component/base */
@@ -850,15 +869,28 @@ footer .contacts-container #contacts a {
   transform: translate(-50%, -50%);
   max-width: 31.25rem;
   width: 100%;
-  height: 22.25rem;
   display: flex;
   padding: 3.75rem;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   gap: 0.5rem;
-  align-self: stretch;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s ease-out;
   background: var(--bg-light);
+}
+@media (max-width: 45rem) {
+  .modal {
+    max-width: 21.25rem;
+    padding: 3.75rem 1.25rem;
+    text-align: center;
+  }
+}
+.modal.visible {
+  opacity: 1;
+  visibility: visible;
+  animation: opacityOn 0.5s;
 }
 .modal .modal-close-btn {
   position: absolute;
@@ -877,7 +909,6 @@ footer .contacts-container #contacts a {
 }
 .modal input[type=text] {
   display: flex;
-  height: 60px;
   max-width: 380px;
   padding: 0 12px;
   align-items: center;
@@ -890,7 +921,7 @@ footer .contacts-container #contacts a {
   font-size: 16px;
   font-style: normal;
   font-weight: 400;
-  line-height: 24px; /* 150% */
+  line-height: 3.75rem;
   text-transform: uppercase;
   color: var(--font-dark);
   transition: all 0.3s ease-in-out;
@@ -908,7 +939,6 @@ footer .contacts-container #contacts a {
 }
 .modal button {
   display: flex;
-  height: 60px;
   min-width: 200px;
   padding: 0 20px;
   justify-content: center;
@@ -924,7 +954,7 @@ footer .contacts-container #contacts a {
   font-size: 16px;
   font-style: normal;
   font-weight: 400;
-  line-height: 24px; /* 150% */
+  line-height: 3.75rem; /* 150% */
   text-transform: uppercase;
   transition: all 0.3s ease-in-out;
 }

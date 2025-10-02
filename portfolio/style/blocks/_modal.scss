@@ -5,14 +5,28 @@
   transform: translate(-50%, -50%);
   max-width: rem(500);
   width: 100%;
-  height: rem(356);
   display: flex;
   padding: rem(60);
   flex-direction: column;
   justify-content: center;
   align-items: center;
   gap: rem(8);
-  align-self: stretch;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s ease-out;
+
+  @include mobile-above {
+    max-width: rem(340);
+    padding: rem(60) rem(20);
+    text-align: center;
+  }
+
+
+  &.visible {
+    opacity: 1;
+    visibility: visible;
+    animation:  opacityOn 0.5s;
+  }
 
   background: var(--bg-light);
 
@@ -36,8 +50,7 @@
 
   input[type="text"] {
     display: flex;
-    height: 60px;
-    max-width: 380px;
+     max-width: 380px;
     padding: 0 12px;
     align-items: center;
     align-self: stretch;
@@ -52,7 +65,7 @@
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
-    line-height: 24px; /* 150% */
+    line-height: rem(60);
     text-transform: uppercase;
 
     color: var(--font-dark);
@@ -69,8 +82,7 @@
 
   button {
     display: flex;
-    height: 60px;
-    min-width: 200px;
+      min-width: 200px;
     padding: 0 20px;
     justify-content: center;
     align-items: center;
@@ -88,7 +100,7 @@
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
-    line-height: 24px; /* 150% */
+    line-height: rem(60); /* 150% */
     text-transform: uppercase;
 
     transition: all 0.3s ease-in-out;
