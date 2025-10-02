@@ -15,12 +15,31 @@ html {
   overflow: hidden;
 }
 
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.overlay-on {
+  opacity: 1;
+  visibility: visible;
+  background: var(--bg-overlay);
+}
+
 :root {
   --bg-dark: rgba(34, 34, 34, 1);
   --font-dark: rgba(34, 34, 34, 1);
   --font-light: #ffffff;
+  --bg-light: rgba(255, 255, 255, 1);
   --bg-red: rgba(255, 60, 60, 1);
   --font-red: rgba(255, 60, 60, 1);
+  --bg-overlay: rgba(34, 34, 34, 0.6);
+  --font-placeholder: rgba(152, 152, 152, 1) // #989898 ;
 }
 
 .h1 {
@@ -728,6 +747,7 @@ footer .contact-form-container .contact-form input[type=text] {
   font-weight: 400;
   line-height: 24px; /* 150% */
   text-transform: uppercase;
+  color: var(--font-dark);
   transition: all 0.3s ease-in-out;
 }
 @media (hover: hover) and (pointer: fine) {
@@ -745,14 +765,11 @@ footer .contact-form-container .contact-form input[type=text] {
     width: 100%;
   }
 }
-footer .contact-form-container .contact-form .input-name {
-  color: #989898;
+footer .contact-form-container .contact-form .input[type=text]::-moz-placeholder {
+  color: var(--font-placeholder);
 }
-footer .contact-form-container .contact-form .input-phone::-moz-placeholder {
-  color: #222;
-}
-footer .contact-form-container .contact-form .input-phone::placeholder {
-  color: #222;
+footer .contact-form-container .contact-form .input[type=text]::placeholder {
+  color: var(--font-placeholder);
 }
 footer .contact-form-container .contact-form button {
   display: flex;
@@ -823,5 +840,98 @@ footer .contacts-container #contacts a {
 @media (max-width: 45rem) {
   footer .contacts-container #contacts a {
     line-height: 20px;
+  }
+}
+
+.modal {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 31.25rem;
+  width: 100%;
+  height: 22.25rem;
+  display: flex;
+  padding: 3.75rem;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  align-self: stretch;
+  background: var(--bg-light);
+}
+.modal .modal-close-btn {
+  position: absolute;
+  right: 1.125rem;
+  top: 1.125rem;
+  cursor: pointer;
+}
+.modal .modal-close-btn svg {
+  transition: all 0.3s ease-in-out;
+  stroke: var(--bg-dark);
+}
+@media (hover: hover) and (pointer: fine) {
+  .modal .modal-close-btn:hover svg {
+    stroke: var(--bg-red);
+  }
+}
+.modal input[type=text] {
+  display: flex;
+  height: 60px;
+  max-width: 380px;
+  padding: 0 12px;
+  align-items: center;
+  align-self: stretch;
+  border: 1px solid #222;
+  background: var(--bg-light);
+  color: #989898;
+  /* component/base */
+  font-family: Oswald;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 150% */
+  text-transform: uppercase;
+  color: var(--font-dark);
+  transition: all 0.3s ease-in-out;
+}
+@media (hover: hover) and (pointer: fine) {
+  .modal input[type=text]:hover {
+    border: 0.0625rem solid var(--bg-red);
+  }
+}
+.modal .input[type=text]::-moz-placeholder {
+  color: var(--font-placeholder);
+}
+.modal .input[type=text]::placeholder {
+  color: var(--font-placeholder);
+}
+.modal button {
+  display: flex;
+  height: 60px;
+  min-width: 200px;
+  padding: 0 20px;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid var(--bg-dark);
+  align-self: stretch;
+  cursor: pointer;
+  color: var(--font-light);
+  background: var(--bg-dark);
+  text-align: center;
+  /* component/base */
+  font-family: Oswald;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 150% */
+  text-transform: uppercase;
+  transition: all 0.3s ease-in-out;
+}
+@media (hover: hover) and (pointer: fine) {
+  .modal button:hover {
+    color: var(--font-dark);
+    background: var(--bg-red);
+    border: 1px solid var(--bg-red);
   }
 }/*# sourceMappingURL=main.css.map */

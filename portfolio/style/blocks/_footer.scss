@@ -36,6 +36,7 @@ footer {
         font-weight: 400;
         line-height: 24px; /* 150% */
         text-transform: uppercase;
+        color: var(--font-dark);
         transition: all 0.3s ease-in-out;
 
         @include hover {
@@ -54,13 +55,9 @@ footer {
           width: 100%;
         }
       }
-
-      .input-name {
-        color: #989898;
-      }
-
-      .input-phone::placeholder {
-        color: #222;
+      
+      .input[type="text"]::placeholder {
+        color: var(--font-placeholder);
       }
 
       button {
