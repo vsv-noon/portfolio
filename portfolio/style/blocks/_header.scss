@@ -34,8 +34,10 @@ header {
       }
 
       .header-navlist-item {
-        width: 100%;
-        display: flex;
+        @include tablet {
+          width: 100%;
+          display: flex;
+        }
       }
 
       .nav-link {

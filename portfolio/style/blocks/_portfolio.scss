@@ -4,7 +4,6 @@
     margin: 0 auto;
     padding: rem(60) 0;
     max-width: rem(1440);
-    overflow: hidden;
 
     .h2 {
       color: #fff;
@@ -21,53 +20,104 @@
       }
     }
 
-    .portfolio-images {
+    .portfolio-slider {
+      position: relative;
+    }
+
+    .slider-container {
+      position: relative;
+      max-width: rem(1440);
+
+      overflow-x: hidden;
+      user-select: none;
+    }
+
+    .hover-zone {
+      position: absolute;
+      top: 0;
+      height: 100%;
+      width: 30%;
+      cursor: pointer;
+      z-index: 10;
+    }
+
+    .hover-zone.left {
+      left: 0;
+    }
+
+    .hover-zone.right {
+      right: 0;
+    }
+
+    .slider-track {      
       display: flex;
-      align-items: center;
+      padding: 0 rem(20);
       gap: rem(20);
+
+      transition: scroll-left 0.3s ease;
+      overflow-x: auto;
+      scrollbar-width: none;
+      
 
       @include tablet-above {
         justify-content: center;
       }
 
-      .tile {
+      .slide {
         display: flex;
         height: rem(654);
       }
 
+      #img-14 {
+        align-items: end;
+      }
+
+      #img-21 {
+        align-items: center;
+      }
+
+      #img-22 {
+        align-items: center;
+      }
+
       #img-20 {
-        // width: rem(400);
         align-items: start;
       }
 
       #img-17 {
-        width: rem(280);
         align-items: center;
         padding-bottom: rem(40);
       }
 
       #img-14 {
-        width: rem(400);
         align-items: center;
       }
       #img-15 {
-        width: rem(220);
         align-items: center;
       }
 
       #img-2 {
-        width: rem(280);
         align-items: start;
       }
 
       #img-5 {
-        width: rem(400);
         align-items: end;
       }
 
       #img-7 {
-        // width: rem(220);
         align-items: center;
+      }
+
+      #img-8 {
+        align-items: start;
+      }
+
+      #img-9 {
+        align-items: center;
+      }
+
+      #img-12 {
+        align-items: start;
       }
 
       img {
@@ -75,5 +125,9 @@
         object-fit: contain;
       }
     }
+
+    .slider-track::-webkit-scrollbar {
+        display: none;
+      }
   }
 }
