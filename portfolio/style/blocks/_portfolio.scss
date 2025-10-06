@@ -39,6 +39,10 @@
       width: 30%;
       cursor: pointer;
       z-index: 10;
+
+      @include tablet {
+        display: none;
+      }
     }
 
     .hover-zone.left {
@@ -49,7 +53,7 @@
       right: 0;
     }
 
-    .slider-track {      
+    .slider-track {
       display: flex;
       padding: 0 rem(20);
       gap: rem(20);
@@ -57,15 +61,15 @@
       transition: scroll-left 0.3s ease;
       overflow-x: auto;
       scrollbar-width: none;
-      
-
-      @include tablet-above {
-        justify-content: center;
-      }
 
       .slide {
         display: flex;
         height: rem(654);
+      }
+
+      img {
+        display: block;
+        object-fit: cover;
       }
 
       #img-14 {
@@ -74,6 +78,11 @@
 
       #img-21 {
         align-items: center;
+
+        img {
+          height: rem(200);
+          width: rem(200);
+        }
       }
 
       #img-22 {
@@ -106,6 +115,11 @@
 
       #img-7 {
         align-items: center;
+
+        img {
+          height: rem(200);
+          width: rem(200);
+        }
       }
 
       #img-8 {
@@ -119,15 +133,10 @@
       #img-12 {
         align-items: start;
       }
-
-      img {
-        height: auto;
-        object-fit: contain;
-      }
     }
 
     .slider-track::-webkit-scrollbar {
-        display: none;
-      }
+      display: none;
+    }
   }
 }

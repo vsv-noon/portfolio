@@ -26,7 +26,7 @@ const slider = () => {
         }
       }
     }, 20);
-  }
+  };
 
   const stopScrolling = () => {
     clearInterval(scrollInterval);
@@ -41,15 +41,44 @@ const slider = () => {
 
   const scrollToSlide = (n) => {
     const slides = document.querySelectorAll(".slide");
+
+    const startSlide = 7;
     let scrollPos = 0;
-    for (let i = 0; i < n - 1; i++) {
+
+    for (let i = 0; i < startSlide - 1; i++) {
       scrollPos += slides[i].offsetWidth + 20;
     }
 
-    sliderTrack.scrollLeft = scrollPos + 280;
+    sliderTrack.scrollLeft =
+      scrollPos -
+      sliderContainer.offsetWidth / 2 +
+      slides[startSlide - 1].offsetWidth / 2 -
+      100;
   };
 
-  window.addEventListener("load", () => scrollToSlide(4));
+  window.addEventListener("load", scrollToSlide);
+  window.addEventListener("resize", scrollToSlide);
+
+  let touchStart = 0;
+  let touchStartScrollLeft = 0;
+  let isTouching = false;
+
+  sliderTrack.addEventListener("touchstart", (e) => {
+    isTouching = true;
+    touchStart = e.touches[0].clientX;
+    touchStartScrollLeft = sliderTrack.scrollLeft;
+  });
+
+  sliderTrack.addEventListener("touchmove", (e) => {
+    if (!isTouching) return;
+    const currentX = e.touches[0].clientX;
+    const deltaX = touchStart - currentX;
+    sliderTrack.scrollLeft = touchStartScrollLeft + deltaX;
+  });
+
+  sliderTrack.addEventListener("touchend", () => {
+    isTouching = false;
+  });
 };
 
 export default slider;
