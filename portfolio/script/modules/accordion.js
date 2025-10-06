@@ -1,11 +1,11 @@
 const allAccordionTitles = document.querySelectorAll(".accordion-title");
 
 const saveAccordionState = (activePanelIndex) => {
-  localStorage.setItem("accordionState", activePanelIndex);
+  sessionStorage.setItem("accordionState", activePanelIndex);
 };
 
 const loadAccordionState = () => {
-  let storedState = localStorage.getItem("accordionState");
+  let storedState = sessionStorage.getItem("accordionState");
 
   if (storedState !== null) {
     allAccordionTitles[storedState].classList.add("is-open");
@@ -21,6 +21,7 @@ const accordion = () => {
     title.addEventListener("click", () => {
       if (title.classList.contains("is-open")) {
         title.classList.remove("is-open");
+        saveAccordionState();
       } else {
         const titlesPlusIsOpen = document.querySelectorAll(".is-open");
         titlesPlusIsOpen.forEach((titlePlusIsOpen) => {
