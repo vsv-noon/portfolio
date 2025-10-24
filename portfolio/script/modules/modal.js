@@ -40,7 +40,6 @@ document.addEventListener("click", (event) => {
   let target = event.target.closest(".modal-close-btn");
   let classes = event.target.classList;
 
-  console.log(classes);
   if (target || classes.contains("overlay-on")) {
     modal.classList.remove("visible");
     document.querySelector(".overlay").classList.remove("overlay-on");

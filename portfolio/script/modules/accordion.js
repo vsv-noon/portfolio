@@ -7,6 +7,8 @@ const saveAccordionState = (activePanelIndex) => {
 const loadAccordionState = () => {
   let storedState = sessionStorage.getItem("accordionState");
 
+  if (storedState === "undefined") return;
+
   if (storedState !== null) {
     allAccordionTitles[storedState].classList.add("is-open");
   } else {

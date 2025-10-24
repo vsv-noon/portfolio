@@ -39,9 +39,12 @@
       width: 30%;
       cursor: pointer;
       z-index: 10;
+    }
 
-      @include tablet {
+    @media (hover: none) and (pointer: coarse) {
+      .hover-zone {
         display: none;
+        // pointer-events: none;
       }
     }
 
